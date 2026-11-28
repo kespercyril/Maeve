@@ -73,6 +73,7 @@ export default function TermsPage() {
           </p>
           <p className="mt-4 text-sm leading-7 text-slate-300">
             Meeve by{" "}
+            <a href="https://github.com/venome0880-glitch" className="underline underline-offset-4 hover:text-white">VENOME</a>, based on Kreo by{" "}
             <a href="https://github.com/rock-forge" className="underline underline-offset-4 hover:text-white">rock-forge</a>.
             {" "}The bot and dashboard source are available under the{" "}
             <a href="https://github.com/rock-forge/Kreo/blob/HEAD/LICENSE" className="underline underline-offset-4 hover:text-white">project license</a>.

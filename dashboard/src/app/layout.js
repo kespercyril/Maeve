@@ -37,8 +37,8 @@ export const metadata = {
     "Discord server music",
     "real-time music dashboard",
   ],
-  authors: [{ name: "Meeve" }],
-  creator: "Meeve",
+  authors: [{ name: "VENOME" }],
+  creator: "VENOME",
   publisher: "Meeve",
   category: "technology",
   alternates: {

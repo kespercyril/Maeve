@@ -99,7 +99,7 @@ test("application emojis prefer the red animated set, preserve key aliases, and 
   assert.equal(fakeClient.emoji.suffle, fakeClient.emoji.shuffle);
 });
 
-test("bot uses red theme colors, rock-forge attribution, and dynamic progressbar dot", () => {
+test("bot uses red theme colors, VENOME credit, rock-forge attribution, and dynamic progressbar dot", () => {
   assert.equal(THEME.accent, 0xEF4444);
   assert.equal(THEME.primary, 0xDC2626);
   assert.equal(resolveBotColor("#3f4652"), "#EF4444");
@@ -108,7 +108,8 @@ test("bot uses red theme colors, rock-forge attribution, and dynamic progressbar
   const client = fixture();
   const home = help.buildHelpMenu(client, member, ".");
   const serialized = JSON.stringify(home);
-  assert.doesNotMatch(serialized, /MOON|VENOME/i);
+  assert.doesNotMatch(serialized, /\bMOON\b/i);
+  assert.match(serialized, /\[Meeve by VENOME\]\(https:\/\/github\.com\/kespercyril\/Maeve\)/);
   assert.doesNotMatch(serialized, /Based on Kreo by rock-forge/);
   assert.equal(home.components[0].toJSON().accent_color, 0xEF4444);
 
@@ -116,7 +117,9 @@ test("bot uses red theme colors, rock-forge attribution, and dynamic progressbar
   assert.ok(aboutCmd, "about command should be registered");
   const aboutPayload = aboutCmd.buildAboutPayload(client, ".");
   const aboutSerialized = JSON.stringify(aboutPayload);
-  assert.doesNotMatch(aboutSerialized, /MOON|VENOME/i);
+  assert.doesNotMatch(aboutSerialized, /\bMOON\b/i);
+  assert.match(aboutSerialized, /\[Meeve by VENOME\]\(https:\/\/github\.com\/kespercyril\/Maeve\)/);
+  assert.match(aboutSerialized, /\*\*Creator:\*\* \[VENOME\]\(https:\/\/github\.com\/venome0880-glitch\)/);
   assert.match(aboutSerialized, /Kreo by rock-forge/);
   assert.match(aboutSerialized, /https:\/\/github\.com\/rock-forge\/Kreo/);
   assert.equal(aboutPayload.components[0].toJSON().accent_color, 0xEF4444);

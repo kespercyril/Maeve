@@ -103,7 +103,7 @@ export default function Home() {
       </main>
 
       <footer className="mx-auto flex max-w-[1360px] flex-wrap items-center justify-between gap-6 border-t border-white/6 px-6 py-7 text-[11px] text-[#7e788e] sm:px-10 lg:px-12">
-        <div className="flex items-center gap-5"><span className="text-2xl font-extrabold tracking-[-.075em] text-[#c8c2d4]">Meeve</span><span>Made for your people.</span></div>
+        <div className="flex items-center gap-5"><span className="text-2xl font-extrabold tracking-[-.075em] text-[#c8c2d4]">Meeve</span><span>Made by VENOME · Built for your people.</span></div>
         <div className="flex gap-6"><Link href="/privacy" className="transition hover:text-[#c2a4ff]">Privacy</Link><Link href="/terms" className="transition hover:text-[#c2a4ff]">Terms</Link></div>
       </footer>
     </div>

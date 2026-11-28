@@ -133,7 +133,8 @@ function buildHelpMenu(client, userId, prefix, {
   if (links.length) container.addActionRowComponents(new ActionRowBuilder().addComponents(links.map(([label, url, emoji]) =>
     new ButtonBuilder().setStyle(ButtonStyle.Link).setLabel(label).setURL(url).setEmoji(icon(client, emoji)))));
   container.addTextDisplayComponents(text(
-    `-# Use \`${inline(prefix)}help <command>\` for usage and aliases. · Menu expires <t:${Math.floor(expiresAt / 1000)}:R>.`,
+    `-# Use \`${inline(prefix)}help <command>\` for usage and aliases. · Menu expires <t:${Math.floor(expiresAt / 1000)}:R>.\n` +
+    `-# [Meeve by VENOME](https://github.com/kespercyril/Maeve)`,
   ));
   return { components: [container], flags: MessageFlags.IsComponentsV2, allowedMentions: { parse: [], repliedUser: false } };
 }

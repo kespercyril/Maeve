@@ -75,7 +75,7 @@ module.exports = {
         support: process.env.SUPPORT_URL || supportServerUrl,
         invite: process.env.INVITE_URL || `https://discord.com/api/oauth2/authorize?client_id=${discordClientId}&permissions=8&scope=bot%20applications.commands`,
         Kreo: "Meeve",
-        power: process.env.POWERED_BY_TEXT || "Powered by Meeve",
+        power: process.env.POWERED_BY_TEXT || "Powered by Meeve • Made by VENOME",
         vanity: process.env.SUPPORT_URL || supportServerUrl,
         guild: process.env.SUPPORT_GUILD_ID || process.env.COMMUNITY_GUILD_ID || "",
     },

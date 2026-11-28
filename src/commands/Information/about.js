@@ -32,7 +32,8 @@ function buildAboutPayload(client, prefix = client.prefix) {
 
   const headerText = new TextDisplayBuilder().setContent(
     `### ${icon(client, "music", "🎶")} About ${botName}\n` +
-    `A red-theme Discord music bot with animated icons and a responsive dashboard.`
+    `A red-theme Discord music bot with animated icons and a responsive dashboard.\n` +
+    `-# ${icon(client, "star", "♦️")} [Meeve by VENOME](https://github.com/kespercyril/Maeve)`
   );
 
   const container = new ContainerBuilder().setAccentColor(THEME.accent);
@@ -51,10 +52,11 @@ function buildAboutPayload(client, prefix = client.prefix) {
     .addSeparatorComponents(new SeparatorBuilder())
     .addTextDisplayComponents(
       new TextDisplayBuilder().setContent(
+        `${icon(client, "dot", "🔴")} **Creator:** [VENOME](https://github.com/venome0880-glitch)\n` +
         `${icon(client, "dot", "🔴")} **Prefix:** \`${prefix || ">"}\` · \`/help\`\n` +
         `${icon(client, "dot", "🔴")} **Commands:** \`${commandCount}\` · **Servers:** \`${serverCount}\`\n\n` +
         `**Credits & License**\n` +
-        `Built on [Kreo by rock-forge](https://github.com/rock-forge/Kreo) under the [project license](https://github.com/kespercyril/Maeve/blob/main/LICENSE).`
+        `Meeve by [VENOME](https://github.com/venome0880-glitch), built on [Kreo by rock-forge](https://github.com/rock-forge/Kreo) under the [project license](https://github.com/kespercyril/Maeve/blob/main/LICENSE).`
       )
     );
 
