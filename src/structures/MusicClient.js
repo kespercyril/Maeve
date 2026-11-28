@@ -4,6 +4,7 @@ const { Client, GatewayIntentBits, Collection, ActivityType } = require("discord
 const mongoose = require("mongoose");
 const { ClusterClient, getInfo } = require("discord-hybrid-sharding");
 const loadPlayerManager = require("../loaders/loadPlayerManager");
+const { resolveStreamUrl } = require("../events/Client/ready");
 const VoiceHealthMonitor = require("../utils/voiceHealthMonitor");
 
 class MusicBot extends Client {
@@ -25,7 +26,7 @@ class MusicBot extends Client {
           {
             name: "Meeve • High Quality Music",
             type: ActivityType.Streaming,
-            url: process.env.STREAM_URL || "https://www.twitch.tv/twitch",
+            url: resolveStreamUrl(process.env.STREAM_URL),
           },
         ],
         status: "online",

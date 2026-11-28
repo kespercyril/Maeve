@@ -48,8 +48,15 @@ module.exports = {
   resolveStreamUrl,
   updateStreamingPresence,
   run: async (client) => {
+    updateStreamingPresence(client, 1);
+    let statusIndex = 2;
+    const presenceInterval = setInterval(() => {
+      updateStreamingPresence(client, statusIndex++);
+    }, 30000);
+    presenceInterval.unref?.();
+
     await require("../../utils/applicationEmojis").loadApplicationEmojis(client, { cleanupLegacy: true });
-    client.logger.log(`${client.user.username} is now online.`, "ready");
+    client.logger.log(`${client.user.username} is now online (Streaming presence active).`, "ready");
     client.logger.log(
       `Ready on ${client.guilds.cache.size} servers, for a total of ${client.users.cache.size} users`,
       "ready",
@@ -127,10 +134,6 @@ module.exports = {
       }
     }, 60000 * 5); // Check every 5 minutes
 
-    updateStreamingPresence(client, 1);
-    setInterval(() => {
-      updateStreamingPresence(client);
-    }, 10000);
     client.logger.log(
       "Auto Reconnect (clientReady): skipping player creation and leaving recovery to Lavalink ready and health checks.",
       "debug"
