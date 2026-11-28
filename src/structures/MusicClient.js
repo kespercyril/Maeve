@@ -1,6 +1,6 @@
 
 
-const { Client, GatewayIntentBits, Collection } = require("discord.js");
+const { Client, GatewayIntentBits, Collection, ActivityType } = require("discord.js");
 const mongoose = require("mongoose");
 const { ClusterClient, getInfo } = require("discord-hybrid-sharding");
 const loadPlayerManager = require("../loaders/loadPlayerManager");
@@ -20,8 +20,15 @@ class MusicBot extends Client {
         GatewayIntentBits.GuildMessages,
         GatewayIntentBits.MessageContent,
       ],
-      properties: {
-        browser: "Discord Android",
+      presence: {
+        activities: [
+          {
+            name: "Maeve • High Quality Music",
+            type: ActivityType.Streaming,
+            url: process.env.STREAM_URL || "https://www.twitch.tv/twitch",
+          },
+        ],
+        status: "online",
       },
       allowedMentions: {
         parse: ["roles", "users", "everyone"],

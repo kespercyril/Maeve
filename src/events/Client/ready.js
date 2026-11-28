@@ -6,6 +6,34 @@ module.exports = {
   name: "clientReady",
   once: true,
   run: async (client) => {
+    const streamUrl = process.env.STREAM_URL || "https://www.twitch.tv/twitch";
+    const updatePresence = () => {
+      if (!client.user) return;
+      const totalMembers = client.guilds.cache.reduce((acc, guild) => acc + guild.memberCount, 0);
+      const statuses = [
+        `Serving ${client.guilds.cache.size} Servers • ${totalMembers} Users`,
+        `Maeve • High Quality Music`,
+        `/help • 24/7 Audio System`,
+        `Vibing with ${totalMembers} Users`
+      ];
+
+      const status = statuses[Math.floor(Math.random() * statuses.length)];
+
+      client.user.setPresence({
+        activities: [
+          {
+            name: status,
+            type: ActivityType.Streaming,
+            url: streamUrl,
+          },
+        ],
+        status: "online",
+      });
+    };
+
+    updatePresence();
+    setInterval(updatePresence, 10000);
+
     await require("../../utils/applicationEmojis").loadApplicationEmojis(client);
     client.logger.log(`${client.user.username} is now online.`, "ready");
     client.logger.log(
@@ -84,33 +112,6 @@ module.exports = {
         client.logger.log(`Error in periodic 24/7 check: ${error.message}`, "error");
       }
     }, 60000 * 5); // Check every 5 minutes
-
-    const streamUrl = process.env.STREAM_URL || "https://www.twitch.tv/maeve";
-    const updatePresence = () => {
-      const totalMembers = client.guilds.cache.reduce((acc, guild) => acc + guild.memberCount, 0);
-      const statuses = [
-        `Serving ${client.guilds.cache.size} Servers • ${totalMembers} Users`,
-        `Maeve • High Quality Music`,
-        `/help • 24/7 Audio System`,
-        `Vibing with ${totalMembers} Users`
-      ];
-
-      const status = statuses[Math.floor(Math.random() * statuses.length)];
-
-      client.user.setPresence({
-        activities: [
-          {
-            name: status,
-            type: ActivityType.Streaming,
-            url: streamUrl,
-          },
-        ],
-        status: "online",
-      });
-    };
-
-    updatePresence();
-    setInterval(updatePresence, 10000);
 
     client.logger.log(
       "Auto Reconnect (clientReady): skipping player creation and leaving recovery to Lavalink ready and health checks.",
