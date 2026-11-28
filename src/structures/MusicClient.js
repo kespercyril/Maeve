@@ -23,7 +23,7 @@ class MusicBot extends Client {
       presence: {
         activities: [
           {
-            name: "Maeve • High Quality Music",
+            name: "Meeve • High Quality Music",
             type: ActivityType.Streaming,
             url: process.env.STREAM_URL || "https://www.twitch.tv/twitch",
           },

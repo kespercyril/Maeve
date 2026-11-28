@@ -1,222 +1,222 @@
 {
   "theme": "red",
   "animated": true,
-  "prefix": "maeve_red_",
+  "prefix": "meeve_red_",
   "emojis": [
     {
       "key": "check",
-      "name": "maeve_red_check",
-      "file": "maeve_red_check.gif",
+      "name": "meeve_red_check",
+      "file": "meeve_red_check.gif",
       "animated": true,
       "fallback": "\u2b55"
     },
     {
       "key": "cross",
-      "name": "maeve_red_cross",
-      "file": "maeve_red_cross.gif",
+      "name": "meeve_red_cross",
+      "file": "meeve_red_cross.gif",
       "animated": true,
       "fallback": "\u274c"
     },
     {
       "key": "info",
-      "name": "maeve_red_info",
-      "file": "maeve_red_info.gif",
+      "name": "meeve_red_info",
+      "file": "meeve_red_info.gif",
       "animated": true,
       "fallback": "\ud83d\udd3b"
     },
     {
       "key": "warn",
-      "name": "maeve_red_warn",
-      "file": "maeve_red_warn.gif",
+      "name": "meeve_red_warn",
+      "file": "meeve_red_warn.gif",
       "animated": true,
       "fallback": "\u2757"
     },
     {
       "key": "star",
-      "name": "maeve_red_star",
-      "file": "maeve_red_star.gif",
+      "name": "meeve_red_star",
+      "file": "meeve_red_star.gif",
       "animated": true,
       "fallback": "\u2666\ufe0f"
     },
     {
       "key": "dot",
-      "name": "maeve_red_dot",
-      "file": "maeve_red_dot.gif",
+      "name": "meeve_red_dot",
+      "file": "meeve_red_dot.gif",
       "animated": true,
       "fallback": "\ud83d\udd34"
     },
     {
       "key": "loading",
-      "name": "maeve_red_loading",
-      "file": "maeve_red_loading.gif",
+      "name": "meeve_red_loading",
+      "file": "meeve_red_loading.gif",
       "animated": true,
       "fallback": "\ud83d\udd34"
     },
     {
       "key": "pause",
-      "name": "maeve_red_pause",
-      "file": "maeve_red_pause.gif",
+      "name": "meeve_red_pause",
+      "file": "meeve_red_pause.gif",
       "animated": true,
       "fallback": "\u23f8\ufe0f"
     },
     {
       "key": "play",
-      "name": "maeve_red_play",
-      "file": "maeve_red_play.gif",
+      "name": "meeve_red_play",
+      "file": "meeve_red_play.gif",
       "animated": true,
       "fallback": "\u25b6\ufe0f"
     },
     {
       "key": "stop",
-      "name": "maeve_red_stop",
-      "file": "maeve_red_stop.gif",
+      "name": "meeve_red_stop",
+      "file": "meeve_red_stop.gif",
       "animated": true,
       "fallback": "\ud83d\uded1"
     },
     {
       "key": "voldown",
-      "name": "maeve_red_voldown",
-      "file": "maeve_red_voldown.gif",
+      "name": "meeve_red_voldown",
+      "file": "meeve_red_voldown.gif",
       "animated": true,
       "fallback": "\ud83d\udd09"
     },
     {
       "key": "volup",
-      "name": "maeve_red_volup",
-      "file": "maeve_red_volup.gif",
+      "name": "meeve_red_volup",
+      "file": "meeve_red_volup.gif",
       "animated": true,
       "fallback": "\ud83d\udd0a"
     },
     {
       "key": "skip",
-      "name": "maeve_red_skip",
-      "file": "maeve_red_skip.gif",
+      "name": "meeve_red_skip",
+      "file": "meeve_red_skip.gif",
       "animated": true,
       "fallback": "\u23ed\ufe0f"
     },
     {
       "key": "previous",
-      "name": "maeve_red_previous",
-      "file": "maeve_red_previous.gif",
+      "name": "meeve_red_previous",
+      "file": "meeve_red_previous.gif",
       "animated": true,
       "fallback": "\u23ee\ufe0f"
     },
     {
       "key": "shuffle",
-      "name": "maeve_red_shuffle",
-      "file": "maeve_red_shuffle.gif",
+      "name": "meeve_red_shuffle",
+      "file": "meeve_red_shuffle.gif",
       "animated": true,
       "fallback": "\ud83d\udd00"
     },
     {
       "key": "loop",
-      "name": "maeve_red_loop",
-      "file": "maeve_red_loop.gif",
+      "name": "meeve_red_loop",
+      "file": "meeve_red_loop.gif",
       "animated": true,
       "fallback": "\ud83d\udd01"
     },
     {
       "key": "dance",
-      "name": "maeve_red_dance",
-      "file": "maeve_red_dance.gif",
+      "name": "meeve_red_dance",
+      "file": "meeve_red_dance.gif",
       "animated": true,
       "fallback": "\ud83d\udd25"
     },
     {
       "key": "music",
-      "name": "maeve_red_music",
-      "file": "maeve_red_music.gif",
+      "name": "meeve_red_music",
+      "file": "meeve_red_music.gif",
       "animated": true,
       "fallback": "\ud83c\udfb6"
     },
     {
       "key": "favourite",
-      "name": "maeve_red_favourite",
-      "file": "maeve_red_favourite.gif",
+      "name": "meeve_red_favourite",
+      "file": "meeve_red_favourite.gif",
       "animated": true,
       "fallback": "\u2764\ufe0f"
     },
     {
       "key": "autoplay",
-      "name": "maeve_red_autoplay",
-      "file": "maeve_red_autoplay.gif",
+      "name": "meeve_red_autoplay",
+      "file": "meeve_red_autoplay.gif",
       "animated": true,
       "fallback": "\u267e\ufe0f"
     },
     {
       "key": "config",
-      "name": "maeve_red_config",
-      "file": "maeve_red_config.gif",
+      "name": "meeve_red_config",
+      "file": "meeve_red_config.gif",
       "animated": true,
       "fallback": "\u2699\ufe0f"
     },
     {
       "key": "utility",
-      "name": "maeve_red_utility",
-      "file": "maeve_red_utility.gif",
+      "name": "meeve_red_utility",
+      "file": "meeve_red_utility.gif",
       "animated": true,
       "fallback": "\ud83d\udee0\ufe0f"
     },
     {
       "key": "filters",
-      "name": "maeve_red_filters",
-      "file": "maeve_red_filters.gif",
+      "name": "meeve_red_filters",
+      "file": "meeve_red_filters.gif",
       "animated": true,
       "fallback": "\ud83c\udf9a\ufe0f"
     },
     {
       "key": "home",
-      "name": "maeve_red_home",
-      "file": "maeve_red_home.gif",
+      "name": "meeve_red_home",
+      "file": "meeve_red_home.gif",
       "animated": true,
       "fallback": "\ud83c\udfe0"
     },
     {
       "key": "search",
-      "name": "maeve_red_search",
-      "file": "maeve_red_search.gif",
+      "name": "meeve_red_search",
+      "file": "meeve_red_search.gif",
       "animated": true,
       "fallback": "\ud83d\udd0e"
     },
     {
       "key": "youtube",
-      "name": "maeve_red_youtube",
-      "file": "maeve_red_youtube.gif",
+      "name": "meeve_red_youtube",
+      "file": "meeve_red_youtube.gif",
       "animated": true,
       "fallback": "\u25b6\ufe0f"
     },
     {
       "key": "spotify",
-      "name": "maeve_red_spotify",
-      "file": "maeve_red_spotify.gif",
+      "name": "meeve_red_spotify",
+      "file": "meeve_red_spotify.gif",
       "animated": true,
       "fallback": "\ud83c\udfb6"
     },
     {
       "key": "ytmusic",
-      "name": "maeve_red_ytmusic",
-      "file": "maeve_red_ytmusic.gif",
+      "name": "meeve_red_ytmusic",
+      "file": "meeve_red_ytmusic.gif",
       "animated": true,
       "fallback": "\ud83c\udfb6"
     },
     {
       "key": "applemusic",
-      "name": "maeve_red_applemusic",
-      "file": "maeve_red_applemusic.gif",
+      "name": "meeve_red_applemusic",
+      "file": "meeve_red_applemusic.gif",
       "animated": true,
       "fallback": "\u2764\ufe0f"
     },
     {
       "key": "deezer",
-      "name": "maeve_red_deezer",
-      "file": "maeve_red_deezer.gif",
+      "name": "meeve_red_deezer",
+      "file": "meeve_red_deezer.gif",
       "animated": true,
       "fallback": "\ud83c\udfb6"
     },
     {
       "key": "jiosaavn",
-      "name": "maeve_red_jiosaavn",
-      "file": "maeve_red_jiosaavn.gif",
+      "name": "meeve_red_jiosaavn",
+      "file": "meeve_red_jiosaavn.gif",
       "animated": true,
       "fallback": "\ud83c\udfb6"
     }

@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="dashboard/public/branding/kreo-banner-v2.webp" alt="Maeve — music for your Discord server" width="960" />
+  <img src="dashboard/public/branding/kreo-banner-v2.webp" alt="Meeve — music for your Discord server" width="960" />
 </p>
 
-<h1 align="center">Maeve</h1>
+<h1 align="center">Meeve</h1>
 
 <p align="center">
   A Discord music bot with a red Discord UI theme, animated application emojis, and a purple, responsive dashboard.<br />
@@ -113,7 +113,7 @@ In production, keep the bridge HTTP API on a private connection and expose only 
 
 Use `/help` or your configured prefix followed by `help` to browse commands. Owners listed in `OWNER_IDS` can see and use owner commands. Discord administrator permission alone does not make someone a bot owner.
 
-At startup, Maeve loads animated red-theme emojis from [`assets/emojis/manifest.json`](./assets/emojis/manifest.json) and automatically syncs any missing animated GIF files in [`assets/emojis/`](./assets/emojis) to its Discord application (`maeve_red_*`). Red-theme fallback icons in [`src/emojis.js`](./src/emojis.js) remain available when Discord application emojis cannot be fetched. Bot owners can also trigger a sync with `/syncemojis` (`>syncemojis`) or `npm run emojis:sync`.
+At startup, Meeve loads animated red-theme emojis from [`assets/emojis/manifest.json`](./assets/emojis/manifest.json) and automatically syncs any missing animated GIF files in [`assets/emojis/`](./assets/emojis) to its Discord application (`meeve_red_*`). Red-theme fallback icons in [`src/emojis.js`](./src/emojis.js) remain available when Discord application emojis cannot be fetched. Bot owners can also trigger a sync with `/syncemojis` (`>syncemojis`) or `npm run emojis:sync`.
 
 ## Check your setup
 
@@ -146,6 +146,6 @@ See the [detailed troubleshooting section](./SETUP_GUIDE.md#9-troubleshooting) f
 
 ## License and third-party notices
 
-Maeve is based on Kreo by **[rock-forge](https://github.com/rock-forge)**. This is a **source-available** release for normal noncommercial use under [LICENSE](./LICENSE). **Commercial use, resale, and public redistribution of modified versions require rock-forge's written permission.** Read the license for the complete permitted use, attribution requirements, and restrictions.
+Meeve is based on Kreo by **[rock-forge](https://github.com/rock-forge)**. This is a **source-available** release for normal noncommercial use under [LICENSE](./LICENSE). **Commercial use, resale, and public redistribution of modified versions require rock-forge's written permission.** Read the license for the complete permitted use, attribution requirements, and restrictions.
 
 Third-party components remain subject to their own terms. See [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md) and the licenses distributed with the dependencies.

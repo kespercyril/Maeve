@@ -237,7 +237,7 @@ export default function SearchPage() {
       if (data.status === "NO_VOICE_CHANNEL") {
         showFeedback("error", "Join a voice channel first, then try again.");
       } else if (data.status === "DIFFERENT_VOICE_CHANNEL") {
-        showFeedback("error", "Maeve is already playing in another voice channel.");
+        showFeedback("error", "Meeve is already playing in another voice channel.");
       } else if (data.success) {
         cacheGuildTrack(track);
         showFeedback("success", `"${track.title}" was added to the queue.`);

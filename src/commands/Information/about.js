@@ -25,7 +25,7 @@ function safeHttpsUrl(value) {
 }
 
 function buildAboutPayload(client, prefix = client.prefix) {
-  const botName = escapeMarkdown(client.user?.username || "Maeve");
+  const botName = escapeMarkdown(client.user?.username || "Meeve");
   const avatarUrl = client.user?.displayAvatarURL?.({ extension: "png", size: 128 });
   const commandCount = client.commands?.size || 0;
   const serverCount = client.guilds?.cache?.size ?? 0;
@@ -61,7 +61,7 @@ function buildAboutPayload(client, prefix = client.prefix) {
   const buttons = [
     ["GitHub", "https://github.com/kespercyril/Maeve", "star", "♦️"],
     ["Dashboard", safeHttpsUrl(client.config?.dashboard?.nextAuthUrl), "home", "🏠"],
-    ["Invite Maeve", safeHttpsUrl(client.config?.links?.invite), "music", "🎶"],
+    ["Invite Meeve", safeHttpsUrl(client.config?.links?.invite), "music", "🎶"],
     ["Support", safeHttpsUrl(client.config?.links?.support), "info", "🔻"],
   ]
     .filter(([, url]) => Boolean(url))
@@ -89,7 +89,7 @@ function buildAboutPayload(client, prefix = client.prefix) {
 module.exports = {
   name: "about",
   category: "Information",
-  description: "Show information, credits, and links for Maeve.",
+  description: "Show information, credits, and links for Meeve.",
   aliases: ["credit", "credits", "botabout"],
   cooldown: 3,
   args: false,

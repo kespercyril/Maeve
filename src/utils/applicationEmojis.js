@@ -4,7 +4,7 @@ const path = require("node:path");
 const DEFAULT_MANIFEST_PATH = path.resolve(__dirname, "../../assets/emojis/manifest.json");
 const LEGACY_PREFIXES = ["km_purple2_", "km_purple_", "sb_"];
 const DEFAULT_ALIASES = { load: "loading", suffle: "shuffle", like: "favourite" };
-const DEFAULT_PREFIXES = ["maeve_red_", "km_red_", "red_", ""];
+const DEFAULT_PREFIXES = ["meeve_red_", "km_red_", "red_", ""];
 
 function loadEmojiManifest(manifestPath = DEFAULT_MANIFEST_PATH) {
   const resolvedPath = path.resolve(manifestPath);
@@ -15,7 +15,7 @@ function loadEmojiManifest(manifestPath = DEFAULT_MANIFEST_PATH) {
   return {
     theme: raw.theme || "red",
     animated: raw.animated !== false,
-    prefix: typeof raw.prefix === "string" && raw.prefix ? raw.prefix : "maeve_red_",
+    prefix: typeof raw.prefix === "string" && raw.prefix ? raw.prefix : "meeve_red_",
     aliases: { ...DEFAULT_ALIASES, ...(raw.aliases && typeof raw.aliases === "object" ? raw.aliases : {}) },
     emojis: entries
       .filter((entry) => entry && typeof entry.key === "string" && typeof entry.name === "string" && typeof entry.file === "string")

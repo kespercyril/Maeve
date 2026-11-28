@@ -34,12 +34,12 @@ test("application emojis prefer the red animated set, preserve key aliases, and 
   const target = { check: "⭕", load: "🔴", shuffle: "🔀", suffle: "🔀", info: "🔻" };
   applyApplicationEmojis(target, [
     { name: "km_purple2_check", id: "1546795892240285780" },
-    { name: "maeve_red_check", id: "1546795892240285788", animated: true },
-    { name: "maeve_red_loading", id: "1546795896929259610", animated: true },
-    { name: "maeve_red_shuffle", id: "1546795904097452057", animated: true },
+    { name: "meeve_red_check", id: "1546795892240285788", animated: true },
+    { name: "meeve_red_loading", id: "1546795896929259610", animated: true },
+    { name: "meeve_red_shuffle", id: "1546795904097452057", animated: true },
   ]);
-  assert.equal(target.check, "<a:maeve_red_check:1546795892240285788>");
-  assert.equal(target.load, "<a:maeve_red_loading:1546795896929259610>");
+  assert.equal(target.check, "<a:meeve_red_check:1546795892240285788>");
+  assert.equal(target.load, "<a:meeve_red_loading:1546795896929259610>");
   assert.equal(target.suffle, target.shuffle);
   assert.equal(target.info, "🔻");
 
@@ -59,7 +59,7 @@ test("application emojis prefer the red animated set, preserve key aliases, and 
 
   let seq = 170000000000000000n;
   const store = new Map([
-    ["legacy", { id: "160000000000000001", name: "maeve_red_check", animated: false }],
+    ["legacy", { id: "160000000000000001", name: "meeve_red_check", animated: false }],
   ]);
   const deleted = [];
   const created = [];
@@ -92,8 +92,8 @@ test("application emojis prefer the red animated set, preserve key aliases, and 
   assert.equal(stats.created, manifest.emojis.length - 1);
   assert.equal(stats.failed, 0);
   assert.deepEqual(deleted, ["160000000000000001"]);
-  assert.ok(created.includes("maeve_red_check"));
-  assert.match(fakeClient.emoji.check, /^<a:maeve_red_check:\d{18}>$/);
+  assert.ok(created.includes("meeve_red_check"));
+  assert.match(fakeClient.emoji.check, /^<a:meeve_red_check:\d{18}>$/);
   assert.equal(fakeClient.emoji.load, fakeClient.emoji.loading);
   assert.equal(fakeClient.emoji.like, fakeClient.emoji.favourite);
   assert.equal(fakeClient.emoji.suffle, fakeClient.emoji.shuffle);
@@ -123,11 +123,11 @@ test("bot uses red theme colors, rock-forge attribution, and dynamic progressbar
 
   const emojis = require("../src/emojis");
   const originalDot = emojis.dot;
-  emojis.dot = "<a:maeve_red_dot:170000000000000099>";
+  emojis.dot = "<a:meeve_red_dot:170000000000000099>";
   try {
     const { progressbar } = require("../src/utils/progressbar");
     const rendered = progressbar({ queue: { current: { length: 100000 } }, shoukaku: { position: 50000 } });
-    assert.ok(rendered.includes("<a:maeve_red_dot:170000000000000099>"));
+    assert.ok(rendered.includes("<a:meeve_red_dot:170000000000000099>"));
   } finally {
     emojis.dot = originalDot;
   }

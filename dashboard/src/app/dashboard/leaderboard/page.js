@@ -133,7 +133,7 @@ export default function GlobalLeaderboardPage() {
         <div className="hidden border-l border-white/10 pl-7 lg:block"><p className="text-xs text-[#878395]">In the moment</p><p className="mt-2 text-6xl font-semibold tracking-[-.07em] text-[#d7c4ff]">{summary.totalListeners}</p><p className="mt-2 text-xs text-[#878395]">people sharing a soundtrack</p></div>
       </header>
       {loading ? <div className="flex items-center gap-3 border-t border-white/8 py-16 text-sm text-[#a5a2b5]"><Loader2 size={18} className="animate-spin text-primary" />Finding the listening rooms…</div> : entries.length === 0 ? (
-        <section className="border-t border-white/8 py-20 text-center"><Radio size={42} strokeWidth={1.2} className="mx-auto mb-6 text-primary" /><h2 className="text-2xl font-semibold tracking-tight">A little quiet right now.</h2><p className="mx-auto mt-4 max-w-md text-sm leading-7 text-[#a5a2b5]">Start listening with Maeve in a server and your session will appear here.</p><Link href="/dashboard" className="studio-button mt-7 inline-flex">Find your server</Link></section>
+        <section className="border-t border-white/8 py-20 text-center"><Radio size={42} strokeWidth={1.2} className="mx-auto mb-6 text-primary" /><h2 className="text-2xl font-semibold tracking-tight">A little quiet right now.</h2><p className="mx-auto mt-4 max-w-md text-sm leading-7 text-[#a5a2b5]">Start listening with Meeve in a server and your session will appear here.</p><Link href="/dashboard" className="studio-button mt-7 inline-flex">Find your server</Link></section>
       ) : (
         <section aria-label="Active listening rooms" className="border-t border-white/10 divide-y divide-white/8">
           {entries.map((entry, index) => {

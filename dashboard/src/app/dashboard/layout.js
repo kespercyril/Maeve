@@ -54,14 +54,14 @@ export default function DashboardLayout({ children }) {
   }
   return <div className="dashboard-shell">
     <aside className="dashboard-sidebar hidden flex-col lg:flex">
-      <Link href="/dashboard" aria-label="Maeve dashboard" className="px-6 pb-10 pt-8"><KreoBrand /></Link>
+      <Link href="/dashboard" aria-label="Meeve dashboard" className="px-6 pb-10 pt-8"><KreoBrand /></Link>
       <div className="min-h-0 flex-1 overflow-y-auto px-4">
         <p className="studio-eyebrow mb-4 px-3">Your library</p>
         <nav aria-label="Your library" className="space-y-1">{collection.map(navLink)}</nav>
         {guildId && <><p className="studio-eyebrow mb-4 mt-10 px-3">Listening room</p><nav aria-label="Server controls" className="space-y-1">{serverLinks.map(navLink)}</nav></>}
       </div>
       <div className="p-5">
-        <Link href="/api/invite" target="_blank" rel="noopener noreferrer" className="mb-6 flex items-center justify-between px-2 text-xs font-medium text-[#a99bbd] transition hover:text-primary">Invite Maeve <ArrowUpRight size={16} /></Link>
+        <Link href="/api/invite" target="_blank" rel="noopener noreferrer" className="mb-6 flex items-center justify-between px-2 text-xs font-medium text-[#a99bbd] transition hover:text-primary">Invite Meeve <ArrowUpRight size={16} /></Link>
         <div className="flex items-center gap-3 border-t border-white/6 px-1 pt-5">
           <div className="grid h-9 w-9 shrink-0 place-items-center overflow-hidden rounded-full bg-primary/10">{session.user?.image ? <img src={session.user.image} alt="" className="h-full w-full object-cover" /> : <User size={17} className="text-primary" />}</div>
           <div className="min-w-0 flex-1"><p className="truncate text-xs font-semibold">{session.user?.name || "Music lover"}</p><p className="mt-1 text-[10px] text-[#777184]">Discord connected</p></div>
@@ -71,12 +71,12 @@ export default function DashboardLayout({ children }) {
     </aside>
     <main ref={main} id="main-content" className="dashboard-content">
       <header className="dashboard-mobile-header shell-topbar fixed inset-x-0 top-0 z-40 flex h-16 items-center justify-between gap-3 px-5 lg:sticky lg:inset-x-auto lg:h-[76px] lg:gap-5 lg:px-9 xl:px-12">
-        <Link href="/dashboard" aria-label="Maeve dashboard" className="shrink-0 lg:hidden"><KreoBrand compact /></Link>
+        <Link href="/dashboard" aria-label="Meeve dashboard" className="shrink-0 lg:hidden"><KreoBrand compact /></Link>
         <div className="hidden min-w-0 items-center gap-3 text-xs text-[#94849f] lg:flex"><Link href="/dashboard" className="shrink-0 hover:text-primary">Your space</Link><span>/</span><span className="truncate text-[#d1c0e3]">{currentLabel}</span></div>
         <span className="min-w-0 flex-1 truncate text-center text-xs text-[#b2a9be] lg:hidden">{currentLabel}</span>
         <div className="flex shrink-0 items-center gap-1 lg:gap-6">
           <CommandPalette guildId={guildId} canViewSettings={canViewSettings} />
-          <Link href="/api/invite" target="_blank" rel="noopener noreferrer" className="hidden min-h-11 items-center gap-2 whitespace-nowrap text-xs text-[#c7b7db] hover:text-primary lg:flex">Invite Maeve <ArrowUpRight size={14} /></Link>
+          <Link href="/api/invite" target="_blank" rel="noopener noreferrer" className="hidden min-h-11 items-center gap-2 whitespace-nowrap text-xs text-[#c7b7db] hover:text-primary lg:flex">Invite Meeve <ArrowUpRight size={14} /></Link>
           <button aria-label="Sign out" onClick={() => signOut({callbackUrl:"/"})} className="grid h-11 w-11 shrink-0 place-items-center rounded-full text-[#b6a9c5] lg:hidden"><LogOut size={18} /></button>
         </div>
       </header>

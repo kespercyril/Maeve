@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export const metadata = {
   title: "Privacy Policy",
-  description: "Privacy Policy for Maeve Dashboard and the Maeve Discord music bot.",
+  description: "Privacy Policy for Meeve Dashboard and the Meeve Discord music bot.",
   alternates: {
     canonical: "/privacy",
   },
@@ -12,7 +12,7 @@ const sections = [
   {
     title: "Information We Process",
     body:
-      "Maeve may process limited Discord-related information needed to provide the bot and dashboard, such as user IDs, server IDs, channel IDs, role IDs, music queue context, and configuration settings.",
+      "Meeve may process limited Discord-related information needed to provide the bot and dashboard, such as user IDs, server IDs, channel IDs, role IDs, music queue context, and configuration settings.",
   },
   {
     title: "How Information Is Used",
@@ -22,27 +22,27 @@ const sections = [
   {
     title: "Dashboard Authentication",
     body:
-      "When you sign in to the dashboard through Discord OAuth, Maeve uses your Discord account data and access token only as needed to confirm identity, check guild membership and permissions, and operate dashboard features.",
+      "When you sign in to the dashboard through Discord OAuth, Meeve uses your Discord account data and access token only as needed to confirm identity, check guild membership and permissions, and operate dashboard features.",
   },
   {
     title: "Stored Server Settings",
     body:
-      "Maeve stores server-specific settings such as music preferences, 24/7 configuration, channel selections, role selections, and related operational data so the bot can function properly in each server.",
+      "Meeve stores server-specific settings such as music preferences, 24/7 configuration, channel selections, role selections, and related operational data so the bot can function properly in each server.",
   },
   {
     title: "Logs and Security",
     body:
-      "Maeve may keep operational logs, action logs, rate-limit records, and diagnostic information to monitor uptime, investigate bugs, prevent abuse, and maintain service security.",
+      "Meeve may keep operational logs, action logs, rate-limit records, and diagnostic information to monitor uptime, investigate bugs, prevent abuse, and maintain service security.",
   },
   {
     title: "Third-Party Services",
     body:
-      "Maeve uses third-party services including Discord, hosting providers, database providers, and music/search infrastructure. Their own privacy practices may also apply to data processed through those platforms.",
+      "Meeve uses third-party services including Discord, hosting providers, database providers, and music/search infrastructure. Their own privacy practices may also apply to data processed through those platforms.",
   },
   {
     title: "Data Sharing",
     body:
-      "Maeve does not sell your personal data. Information is only shared when necessary to run the service, comply with legal obligations, enforce security, or work with service providers that support Maeve operations.",
+      "Meeve does not sell your personal data. Information is only shared when necessary to run the service, comply with legal obligations, enforce security, or work with service providers that support Meeve operations.",
   },
   {
     title: "Data Retention",
@@ -52,17 +52,17 @@ const sections = [
   {
     title: "Your Choices",
     body:
-      "You can stop using Maeve at any time by removing the bot from your server or stopping dashboard use. Server owners may remove stored server settings by disabling relevant features or removing Maeve from the server.",
+      "You can stop using Meeve at any time by removing the bot from your server or stopping dashboard use. Server owners may remove stored server settings by disabling relevant features or removing Meeve from the server.",
   },
   {
     title: "Policy Updates",
     body:
-      "This Privacy Policy may be updated from time to time. Continued use of Maeve after updates means you accept the revised policy.",
+      "This Privacy Policy may be updated from time to time. Continued use of Meeve after updates means you accept the revised policy.",
   },
   {
     title: "Contact",
     body:
-      "For privacy-related questions, contact the Maeve operator through the official support or community channels.",
+      "For privacy-related questions, contact the Meeve operator through the official support or community channels.",
   },
 ];
 
@@ -71,7 +71,7 @@ export default function PrivacyPage() {
     <main className="min-h-screen bg-[#09060f] px-5 py-12 text-white sm:px-8">
       <div className="mx-auto max-w-4xl">
         <div className="kreo-panel p-6 sm:p-8">
-          <p className="text-sm font-semibold uppercase tracking-[0.24em] text-white/45">Maeve</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.24em] text-white/45">Meeve</p>
           <h1 className="gradient-text mt-3 text-4xl font-semibold text-white">Privacy Policy</h1>
           <p className="mt-4 text-sm leading-7 text-slate-300">
             Last updated: April 30, 2026

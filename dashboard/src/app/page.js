@@ -46,10 +46,10 @@ export default function Home() {
   return (
     <div className="landing-shell relative isolate min-h-screen overflow-x-clip text-[#f5f4ff]">
       <header className="mx-auto flex max-w-[1360px] items-center justify-between gap-6 px-6 py-7 sm:px-10 lg:px-12">
-        <Link href="/" aria-label="Maeve home"><KreoBrand /></Link>
+        <Link href="/" aria-label="Meeve home"><KreoBrand /></Link>
         <nav aria-label="Main navigation" className="flex items-center gap-7 sm:gap-10">
           <a href="#experience" className="hidden text-[13px] text-[#a5a2b5] transition-colors hover:text-white sm:block">The experience</a>
-          <Link href="/api/invite" target="_blank" rel="noopener noreferrer" className="hidden items-center gap-1.5 text-[13px] text-[#a5a2b5] transition-colors hover:text-white md:inline-flex">Invite Maeve <ArrowUpRight size={14} /></Link>
+          <Link href="/api/invite" target="_blank" rel="noopener noreferrer" className="hidden items-center gap-1.5 text-[13px] text-[#a5a2b5] transition-colors hover:text-white md:inline-flex">Invite Meeve <ArrowUpRight size={14} /></Link>
           <button onClick={login} disabled={loginDisabled} className="inline-flex min-h-11 items-center gap-3 text-[13px] font-semibold transition-colors hover:text-primary disabled:opacity-50">
             {signingIn ? <Loader2 size={16} className="animate-spin" /> : null}Log in with Discord<ArrowUpRight size={17} />
           </button>
@@ -103,7 +103,7 @@ export default function Home() {
       </main>
 
       <footer className="mx-auto flex max-w-[1360px] flex-wrap items-center justify-between gap-6 border-t border-white/6 px-6 py-7 text-[11px] text-[#7e788e] sm:px-10 lg:px-12">
-        <div className="flex items-center gap-5"><span className="text-2xl font-extrabold tracking-[-.075em] text-[#c8c2d4]">Maeve</span><span>Made for your people.</span></div>
+        <div className="flex items-center gap-5"><span className="text-2xl font-extrabold tracking-[-.075em] text-[#c8c2d4]">Meeve</span><span>Made for your people.</span></div>
         <div className="flex gap-6"><Link href="/privacy" className="transition hover:text-[#c2a4ff]">Privacy</Link><Link href="/terms" className="transition hover:text-[#c2a4ff]">Terms</Link></div>
       </footer>
     </div>

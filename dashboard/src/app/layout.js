@@ -20,15 +20,15 @@ export const viewport = {
 export const metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Maeve Dashboard | Discord Music Dashboard",
-    template: "%s | Maeve",
+    default: "Meeve Dashboard | Discord Music Dashboard",
+    template: "%s | Meeve",
   },
   description:
-    "Maeve Dashboard is a real-time Discord music dashboard for controlling playback, queue, and server music settings with a modern web interface.",
-  applicationName: "Maeve Dashboard",
+    "Meeve Dashboard is a real-time Discord music dashboard for controlling playback, queue, and server music settings with a modern web interface.",
+  applicationName: "Meeve Dashboard",
   keywords: [
-    "Maeve",
-    "Maeve Dashboard",
+    "Meeve",
+    "Meeve Dashboard",
     "Discord music bot",
     "Discord music dashboard",
     "music bot dashboard",
@@ -37,9 +37,9 @@ export const metadata = {
     "Discord server music",
     "real-time music dashboard",
   ],
-  authors: [{ name: "Maeve" }],
-  creator: "Maeve",
-  publisher: "Maeve",
+  authors: [{ name: "Meeve" }],
+  creator: "Meeve",
+  publisher: "Meeve",
   category: "technology",
   alternates: {
     canonical: "/",
@@ -59,29 +59,29 @@ export const metadata = {
   openGraph: {
     type: "website",
     url: siteUrl,
-    siteName: "Maeve Dashboard",
-    title: "Maeve Dashboard | Discord Music Dashboard",
+    siteName: "Meeve Dashboard",
+    title: "Meeve Dashboard | Discord Music Dashboard",
     description:
-      "Control music, queue, playback, and server music settings from a fast real-time Discord dashboard built for Maeve.",
+      "Control music, queue, playback, and server music settings from a fast real-time Discord dashboard built for Meeve.",
     images: [
       {
         url: "/branding/kreo-banner-v2.webp",
         width: 1600,
         height: 640,
-        alt: "Maeve Dashboard preview",
+        alt: "Meeve Dashboard preview",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Maeve Dashboard | Discord Music Dashboard",
+    title: "Meeve Dashboard | Discord Music Dashboard",
     description:
-      "Real-time Discord music control with Maeve Dashboard.",
+      "Real-time Discord music control with Meeve Dashboard.",
     images: ["/branding/kreo-banner-v2.webp"],
   },
   appleWebApp: {
     capable: true,
-    title: "Maeve Dashboard",
+    title: "Meeve Dashboard",
     statusBarStyle: "black-translucent",
   },
   icons: {

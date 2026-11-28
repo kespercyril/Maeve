@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export const metadata = {
   title: "Terms of Service",
-  description: "Terms of Service for Maeve Dashboard and the Maeve Discord music bot.",
+  description: "Terms of Service for Meeve Dashboard and the Meeve Discord music bot.",
   alternates: {
     canonical: "/terms",
   },
@@ -12,52 +12,52 @@ const sections = [
   {
     title: "Acceptance of Terms",
     body:
-      "By using Maeve, the Maeve Dashboard, or inviting the bot into a Discord server, you agree to these Terms of Service. If you do not agree, do not use the service.",
+      "By using Meeve, the Meeve Dashboard, or inviting the bot into a Discord server, you agree to these Terms of Service. If you do not agree, do not use the service.",
   },
   {
     title: "Service Description",
     body:
-      "Maeve is a free Discord music bot with a web dashboard for music playback, queue control, and server configuration. Features may change, improve, or be removed at any time.",
+      "Meeve is a free Discord music bot with a web dashboard for music playback, queue control, and server configuration. Features may change, improve, or be removed at any time.",
   },
   {
     title: "Acceptable Use",
     body:
-      "You agree not to abuse, overload, reverse engineer, disrupt, or attempt unauthorized access to Maeve, its dashboard, connected infrastructure, or other users' servers and data.",
+      "You agree not to abuse, overload, reverse engineer, disrupt, or attempt unauthorized access to Meeve, its dashboard, connected infrastructure, or other users' servers and data.",
   },
   {
     title: "Third-Party Services",
     body:
-      "Maeve relies on third-party services such as Discord, Lavalink, hosting providers, and music/search sources. Availability, results, and playback behavior may depend on those services.",
+      "Meeve relies on third-party services such as Discord, Lavalink, hosting providers, and music/search sources. Availability, results, and playback behavior may depend on those services.",
   },
   {
     title: "Server Responsibility",
     body:
-      "Server owners and staff are responsible for how Maeve is configured and used in their communities. You are responsible for permissions you grant and the actions you take through the dashboard or bot commands.",
+      "Server owners and staff are responsible for how Meeve is configured and used in their communities. You are responsible for permissions you grant and the actions you take through the dashboard or bot commands.",
   },
   {
     title: "Availability and Warranty",
     body:
-      "Maeve is provided on an as-is and as-available basis without warranties of uptime, fitness for a particular purpose, accuracy, or uninterrupted service.",
+      "Meeve is provided on an as-is and as-available basis without warranties of uptime, fitness for a particular purpose, accuracy, or uninterrupted service.",
   },
   {
     title: "Limitation of Liability",
     body:
-      "To the maximum extent allowed by law, Maeve and its operator will not be liable for indirect, incidental, special, consequential, or loss-related damages arising from use of the bot or dashboard.",
+      "To the maximum extent allowed by law, Meeve and its operator will not be liable for indirect, incidental, special, consequential, or loss-related damages arising from use of the bot or dashboard.",
   },
   {
     title: "Termination",
     body:
-      "Access to Maeve or the dashboard may be limited, suspended, or terminated at any time for abuse, security concerns, maintenance, legal reasons, or operational issues.",
+      "Access to Meeve or the dashboard may be limited, suspended, or terminated at any time for abuse, security concerns, maintenance, legal reasons, or operational issues.",
   },
   {
     title: "Changes to These Terms",
     body:
-      "These Terms may be updated from time to time. Continued use of Maeve after changes means you accept the updated Terms.",
+      "These Terms may be updated from time to time. Continued use of Meeve after changes means you accept the updated Terms.",
   },
   {
     title: "Contact",
     body:
-      "For questions about these Terms, contact the Maeve operator through the official support or community channels.",
+      "For questions about these Terms, contact the Meeve operator through the official support or community channels.",
   },
 ];
 
@@ -66,13 +66,13 @@ export default function TermsPage() {
     <main className="min-h-screen bg-[#09060f] px-5 py-12 text-white sm:px-8">
       <div className="mx-auto max-w-4xl">
         <div className="kreo-panel p-6 sm:p-8">
-          <p className="text-sm font-semibold uppercase tracking-[0.24em] text-white/45">Maeve</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.24em] text-white/45">Meeve</p>
           <h1 className="gradient-text mt-3 text-4xl font-semibold text-white">Terms of Service</h1>
           <p className="mt-4 text-sm leading-7 text-slate-300">
             Last updated: April 30, 2026
           </p>
           <p className="mt-4 text-sm leading-7 text-slate-300">
-            Maeve by{" "}
+            Meeve by{" "}
             <a href="https://github.com/rock-forge" className="underline underline-offset-4 hover:text-white">rock-forge</a>.
             {" "}The bot and dashboard source are available under the{" "}
             <a href="https://github.com/rock-forge/Kreo/blob/HEAD/LICENSE" className="underline underline-offset-4 hover:text-white">project license</a>.

@@ -127,7 +127,7 @@ function buildHelpMenu(client, userId, prefix, {
   }
   const links = [
     ["Open dashboard", client.config.dashboard?.nextAuthUrl, "home"],
-    ["Invite Maeve", client.config.links?.invite, "music"],
+    ["Invite Meeve", client.config.links?.invite, "music"],
     ["Support", client.config.links?.support, "info"],
   ].filter(([, url]) => { try { const parsed = new URL(url); return parsed.protocol === "https:"; } catch { return false; } });
   if (links.length) container.addActionRowComponents(new ActionRowBuilder().addComponents(links.map(([label, url, emoji]) =>
