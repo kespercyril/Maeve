@@ -2,7 +2,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const DEFAULT_MANIFEST_PATH = path.resolve(__dirname, "../../assets/emojis/manifest.json");
-const LEGACY_PREFIXES = ["km_purple2_", "km_purple_", "sb_"];
+const LEGACY_PREFIXES = ["moon_red_", "maeve_red_", "km_purple2_", "km_purple_", "sb_"];
 const DEFAULT_ALIASES = { load: "loading", suffle: "shuffle", like: "favourite" };
 const DEFAULT_PREFIXES = ["meeve_red_", "km_red_", "red_", ""];
 
