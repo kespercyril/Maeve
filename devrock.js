@@ -1154,9 +1154,9 @@ manager.on("clusterCreate", (cluster) => {
 });
 
 console.clear();
-// MOON Banner
+// Maeve Banner
 console.log(`\x1b[91m
-    ( o.o )  MOON
+    ( o.o )  Maeve
    ( > ^ < ) BOT
 \x1b[0m`);
 Logger.ready("System Initialized! Spawning Clusters...");

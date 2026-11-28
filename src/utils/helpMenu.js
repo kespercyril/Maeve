@@ -127,14 +127,13 @@ function buildHelpMenu(client, userId, prefix, {
   }
   const links = [
     ["Open dashboard", client.config.dashboard?.nextAuthUrl, "home"],
-    ["Invite MOON", client.config.links?.invite, "music"],
+    ["Invite Maeve", client.config.links?.invite, "music"],
     ["Support", client.config.links?.support, "info"],
   ].filter(([, url]) => { try { const parsed = new URL(url); return parsed.protocol === "https:"; } catch { return false; } });
   if (links.length) container.addActionRowComponents(new ActionRowBuilder().addComponents(links.map(([label, url, emoji]) =>
     new ButtonBuilder().setStyle(ButtonStyle.Link).setLabel(label).setURL(url).setEmoji(icon(client, emoji)))));
   container.addTextDisplayComponents(text(
-    `-# Use \`${inline(prefix)}help <command>\` for usage and aliases. · Menu expires <t:${Math.floor(expiresAt / 1000)}:R>.\n` +
-    `-# [MOON by VENOME](https://github.com/venome0880-glitch/MOON)`,
+    `-# Use \`${inline(prefix)}help <command>\` for usage and aliases. · Menu expires <t:${Math.floor(expiresAt / 1000)}:R>.`,
   ));
   return { components: [container], flags: MessageFlags.IsComponentsV2, allowedMentions: { parse: [], repliedUser: false } };
 }

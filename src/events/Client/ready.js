@@ -85,11 +85,12 @@ module.exports = {
       }
     }, 60000 * 5); // Check every 5 minutes
 
-    setInterval(() => {
+    const streamUrl = process.env.STREAM_URL || "https://www.twitch.tv/maeve";
+    const updatePresence = () => {
       const totalMembers = client.guilds.cache.reduce((acc, guild) => acc + guild.memberCount, 0);
       const statuses = [
         `Serving ${client.guilds.cache.size} Servers • ${totalMembers} Users`,
-        `MOON • High Quality Music`,
+        `Maeve • High Quality Music`,
         `/help • 24/7 Audio System`,
         `Vibing with ${totalMembers} Users`
       ];
@@ -100,12 +101,16 @@ module.exports = {
         activities: [
           {
             name: status,
-            type: ActivityType.Custom,
+            type: ActivityType.Streaming,
+            url: streamUrl,
           },
         ],
         status: "online",
       });
-    }, 10000);
+    };
+
+    updatePresence();
+    setInterval(updatePresence, 10000);
 
     client.logger.log(
       "Auto Reconnect (clientReady): skipping player creation and leaving recovery to Lavalink ready and health checks.",

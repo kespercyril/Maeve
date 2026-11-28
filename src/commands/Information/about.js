@@ -25,15 +25,14 @@ function safeHttpsUrl(value) {
 }
 
 function buildAboutPayload(client, prefix = client.prefix) {
-  const botName = escapeMarkdown(client.user?.username || "MOON");
+  const botName = escapeMarkdown(client.user?.username || "Maeve");
   const avatarUrl = client.user?.displayAvatarURL?.({ extension: "png", size: 128 });
   const commandCount = client.commands?.size || 0;
   const serverCount = client.guilds?.cache?.size ?? 0;
 
   const headerText = new TextDisplayBuilder().setContent(
     `### ${icon(client, "music", "🎶")} About ${botName}\n` +
-    `A red-theme Discord music bot with animated icons and a responsive dashboard.\n` +
-    `-# ${icon(client, "star", "♦️")} [MOON by VENOME](https://github.com/venome0880-glitch/MOON)`
+    `A red-theme Discord music bot with animated icons and a responsive dashboard.`
   );
 
   const container = new ContainerBuilder().setAccentColor(THEME.accent);
@@ -52,18 +51,17 @@ function buildAboutPayload(client, prefix = client.prefix) {
     .addSeparatorComponents(new SeparatorBuilder())
     .addTextDisplayComponents(
       new TextDisplayBuilder().setContent(
-        `${icon(client, "dot", "🔴")} **Creator:** [VENOME](https://github.com/venome0880-glitch/MOON)\n` +
         `${icon(client, "dot", "🔴")} **Prefix:** \`${prefix || ">"}\` · \`/help\`\n` +
         `${icon(client, "dot", "🔴")} **Commands:** \`${commandCount}\` · **Servers:** \`${serverCount}\`\n\n` +
         `**Credits & License**\n` +
-        `Built on [Kreo by rock-forge](https://github.com/rock-forge/Kreo) under the [project license](https://github.com/venome0880-glitch/MOON/blob/main/LICENSE).`
+        `Built on [Kreo by rock-forge](https://github.com/rock-forge/Kreo) under the [project license](https://github.com/kespercyril/Maeve/blob/main/LICENSE).`
       )
     );
 
   const buttons = [
-    ["GitHub", "https://github.com/venome0880-glitch/MOON", "star", "♦️"],
+    ["GitHub", "https://github.com/kespercyril/Maeve", "star", "♦️"],
     ["Dashboard", safeHttpsUrl(client.config?.dashboard?.nextAuthUrl), "home", "🏠"],
-    ["Invite MOON", safeHttpsUrl(client.config?.links?.invite), "music", "🎶"],
+    ["Invite Maeve", safeHttpsUrl(client.config?.links?.invite), "music", "🎶"],
     ["Support", safeHttpsUrl(client.config?.links?.support), "info", "🔻"],
   ]
     .filter(([, url]) => Boolean(url))
@@ -91,7 +89,7 @@ function buildAboutPayload(client, prefix = client.prefix) {
 module.exports = {
   name: "about",
   category: "Information",
-  description: "Show information, credits, and links for MOON.",
+  description: "Show information, credits, and links for Maeve.",
   aliases: ["credit", "credits", "botabout"],
   cooldown: 3,
   args: false,

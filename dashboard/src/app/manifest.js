@@ -1,9 +1,9 @@
 export default function manifest() {
   return {
-    name: "MOON Dashboard",
-    short_name: "MOON",
+    name: "Maeve Dashboard",
+    short_name: "Maeve",
     description:
-      "A real-time Discord music dashboard for controlling MOON playback, queue, and server settings.",
+      "A real-time Discord music dashboard for controlling Maeve playback, queue, and server settings.",
     start_url: "/",
     display: "standalone",
     background_color: "#09090f",

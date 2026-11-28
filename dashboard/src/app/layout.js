@@ -20,15 +20,15 @@ export const viewport = {
 export const metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "MOON Dashboard | Discord Music Dashboard",
-    template: "%s | MOON",
+    default: "Maeve Dashboard | Discord Music Dashboard",
+    template: "%s | Maeve",
   },
   description:
-    "MOON Dashboard is a real-time Discord music dashboard for controlling playback, queue, and server music settings with a modern web interface.",
-  applicationName: "MOON Dashboard",
+    "Maeve Dashboard is a real-time Discord music dashboard for controlling playback, queue, and server music settings with a modern web interface.",
+  applicationName: "Maeve Dashboard",
   keywords: [
-    "MOON",
-    "MOON Dashboard",
+    "Maeve",
+    "Maeve Dashboard",
     "Discord music bot",
     "Discord music dashboard",
     "music bot dashboard",
@@ -37,9 +37,9 @@ export const metadata = {
     "Discord server music",
     "real-time music dashboard",
   ],
-  authors: [{ name: "MOON" }],
-  creator: "MOON",
-  publisher: "MOON",
+  authors: [{ name: "Maeve" }],
+  creator: "Maeve",
+  publisher: "Maeve",
   category: "technology",
   alternates: {
     canonical: "/",
@@ -59,29 +59,29 @@ export const metadata = {
   openGraph: {
     type: "website",
     url: siteUrl,
-    siteName: "MOON Dashboard",
-    title: "MOON Dashboard | Discord Music Dashboard",
+    siteName: "Maeve Dashboard",
+    title: "Maeve Dashboard | Discord Music Dashboard",
     description:
-      "Control music, queue, playback, and server music settings from a fast real-time Discord dashboard built for MOON.",
+      "Control music, queue, playback, and server music settings from a fast real-time Discord dashboard built for Maeve.",
     images: [
       {
         url: "/branding/kreo-banner-v2.webp",
         width: 1600,
         height: 640,
-        alt: "MOON Dashboard preview",
+        alt: "Maeve Dashboard preview",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "MOON Dashboard | Discord Music Dashboard",
+    title: "Maeve Dashboard | Discord Music Dashboard",
     description:
-      "Real-time Discord music control with MOON Dashboard.",
+      "Real-time Discord music control with Maeve Dashboard.",
     images: ["/branding/kreo-banner-v2.webp"],
   },
   appleWebApp: {
     capable: true,
-    title: "MOON Dashboard",
+    title: "Maeve Dashboard",
     statusBarStyle: "black-translucent",
   },
   icons: {
